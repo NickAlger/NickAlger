@@ -7,7 +7,7 @@
   font-style: italic;
 }
 
-/* Listing index pages (Publications/Software/Notes) repeat their own title
+/* Listing index pages (Papers/Software/Notes) repeat their own title
    right below the navbar item that's already highlighted for them — drop it.
    Scoped to pages that actually contain a listing, so individual content
    pages (a specific paper, project, or note) keep their title. */
@@ -18,13 +18,13 @@ body:has(.quarto-listing) #title-block-header {
 /* An individual paper/project/note page auto-shows its `description:` field
    as a subtitle right under the title — redundant with the real abstract
    or body text that follows. `description` is still used by the listing
-   cards on Publications/Software/Notes; this only hides the title-block
+   cards on Papers/Software/Notes; this only hides the title-block
    copy of it. */
 .quarto-title-block .description {
   display: none;
 }
 
-/* Publications listing (pub-listing.ejs.md) */
+/* Papers listing (pub-listing.ejs.md) */
 .pub-list {
   display: flex;
   flex-direction: column;
@@ -68,8 +68,14 @@ body:has(.quarto-listing) #title-block-header {
   gap: 0.6rem;
   color: var(--bs-body-color);
   font-size: 0.9rem;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.1rem;
   line-height: 1.3;
+}
+
+.pub-kind {
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-bottom: 0.4rem;
 }
 
 .pub-author p {

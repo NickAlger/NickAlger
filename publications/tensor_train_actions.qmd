@@ -2,7 +2,7 @@
 title: "Tensor train construction from tensor actions, with application to compression of large high order derivative tensors"
 author: "Nick Alger, Peng Chen, and Omar Ghattas"
 date: 2020-10-27
-categories: [Published]
+kind: "SIAM Journal on Scientific Computing"
 image: tt_peeling.png
 description: "A method to a construct a tensor train from multilinear tensor actions, enabling compression of implicitly defined large high order derivative tensors. Access to tensor entries is not required."
 venue: "SIAM Journal on Scientific Computing 42, no. 5 (2020): A3516-A3539."

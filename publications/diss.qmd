@@ -2,7 +2,7 @@
 title: "Data-scalable Hessian preconditioning for distributed parameter PDE-constrained inverse problems"
 author: "Nick Alger"
 date: 2019-06-21
-categories: [Ph.D. Dissertation]
+kind: "Ph.D. dissertation"
 image: diss_hesseigs.png
 description: "My Ph.D. dissertation. I study the relationship between information content and Hessian eigenvalues in inverse problems, and how highly informative data negatively impacts the performance of numerical methods. I argue that these issues can be addressed by building data scalable Hessian preconditioners, and construct several such preconditioners."
 venue: "PhD dissertation, The University of Texas at Austin, 2019."

@@ -2,7 +2,7 @@
 title: "Inexact Newton methods for stochastic nonconvex optimization with applications to neural network training"
 author: "Thomas O'Leary-Roseberry, Nick Alger, and Omar Ghattas"
 date: 2019-7-31
-categories: [Unpublished]
+kind: "Preprint"
 image: inexact_hesseigs.png
 description: "A numerical and theoretical study of stochastic inexact Newton methods in nonconvex optimization."
 venue: "arXiv preprint arXiv:1905.06738 (2019)."

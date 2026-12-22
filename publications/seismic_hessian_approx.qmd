@@ -2,7 +2,7 @@
 title: "Accelerating seismic inversion and uncertainty quantification with efficient high-rank Hessian approximations"
 author: "Mathew Hu, Nick Alger, Rami Nammour, and Omar Ghattas"
 date: 2025-07-14
-categories: [In review]
+kind: "In review"
 image: pdo_hessian.png
 description: "A high-rank Hessian approximation method based on combining sampled rows and columns of the Hessian's pseudo-differential symbol. Unifies point spread function and pseudo-differential operator probing. Used to accelerate seismic full waveform inversion and Bayesian MCMC."
 venue: "arXiv preprint arXiv:2507.10804 (2025). In review."

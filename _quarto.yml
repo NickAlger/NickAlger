@@ -12,7 +12,7 @@ website:
       - href: index.qmd
         text: Home
       - href: publications.qmd
-        text: Publications
+        text: Papers
       - href: software.qmd
         text: Software
       - href: notes.qmd

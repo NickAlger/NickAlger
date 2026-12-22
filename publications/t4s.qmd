@@ -2,7 +2,7 @@
 title: "Tucker tensor train Taylor series"
 author: "Nick Alger, Blake Christierson, Peng Chen, and Omar Ghattas"
 date: 2026-07-09
-categories: [In review]
+kind: "In review"
 image: t4s_edgevars.png
 description: "Efficient construction of high order Taylor series surrogate models for PDE-based mappings in scientific machine learning. Large implicitly defined derivative tensors are approximated by Tucker tensor trains, a type of low rank tensor network."
 venue: "arXiv preprint arXiv:2603.21141 (2026). In review."

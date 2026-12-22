@@ -2,7 +2,7 @@
 title: "Low Rank Saddle Free Newton: A Scalable Method for Stochastic Nonconvex Optimization"
 author: "Thomas O'Leary-Roseberry, Nick Alger, and Omar Ghattas"
 date: 2020-02-07
-categories: [Unpublished]
+kind: "Preprint"
 image: LRSFN_spectrum.png
 description: "A matrix-free scalable low-rank saddle-free Newton method for stochastic nonconvex optimization. By flipping negative Hessian eigenvalues, Newton iterates escape indefinite regions faster."
 venue: "arXiv preprint arXiv:2002.02881 (2020)."

@@ -2,7 +2,7 @@
 title: "Large-scale Bayesian inversion with complex models demands structure-exploiting high-rank Hessian approximations"
 author: "Nick Alger, Tucker Hartland, Toby Isaac, and Noemi Petra"
 date: 2025-06-10
-categories: [Position Papers]
+kind: "Position paper"
 image: ice_spectrum.png
 description: "Short position paper arguing that large-scale Bayesian inverse problems with informative data need new structure-exploiting high-rank Hessian approximation methods."
 venue: "Position paper, Inverse Methods for Complex Systems under Uncertainty Workshop (DOE ASCR). June 2025. Rockville, MD."

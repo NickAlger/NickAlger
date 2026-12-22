@@ -2,7 +2,7 @@
 title: "Moving ship thermometry"
 author: "James A. Mercer, Nick Alger, Bruce M. Howe, Rex K. Andrew, and John A. Colosi"
 date: 2006-11-28
-categories: [Published]
+kind: "The Journal of the Acoustical Society of America"
 description: "A preliminary thermal snapshot of the NE Pacific Ocean basin based on data from the Long-range Ocean Acoustic Propagation Experiment (LOAPEX), using sound wave travel time data and a simple linearized inversion method."
 venue: "The Journal of the Acoustical Society of America 120, no. 5 (2006): 3061-3061."
 ---

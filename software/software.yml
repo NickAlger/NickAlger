@@ -1,3 +1,11 @@
+- title: "lgpsf and lgpsf-hessian"
+  href: "https://github.com/NickAlger/lgpsf"
+  author: "Nick Alger"
+  date: 2026-07-23
+  categories: [C++, Python, C, PETSc]
+  image: software/lgpsf_pine_island_ellipsoids.png
+  description: "Laguerre-Gaussian point spread function approximation of large, high-rank, matrix-free operators, developed for the [ice sheet inversion](publications/lgpsf_ice_sheet.qmd) paper. [**lgpsf**](https://github.com/NickAlger/lgpsf) recovers an operator from its action on random vectors (header-only C++17, Python bindings). [**lgpsf-hessian**](https://github.com/NickAlger/lgpsf-hessian) builds on it to approximate Hessians in distributed memory on PETSc, for preconditioning, sampling, and uncertainty quantification."
+
 - title: "T3Toolbox"
   href: "https://github.com/NickAlger/T3Toolbox"
   author: "Nick Alger, Blake Christierson"

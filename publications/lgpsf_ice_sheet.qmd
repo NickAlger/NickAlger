@@ -1,0 +1,29 @@
+---
+title: "Fast continental scale ice sheet inversion via high-rank Laguerre-Gaussian point spread function Hessian approximation"
+author: "Nick Alger, Tucker Hartland, Srinivas Eswar, Noemi Petra, and Omar Ghattas"
+date: 2026-12-18
+kind: "In review"
+image: lgpsf_antarctica.png
+description: "A Laguerre-Gaussian point spread function method for preconditioning high-rank Hessians in large-scale inverse problems, demonstrated on inversion for basal friction beneath the Antarctic ice sheet with a nonlinear full-Stokes model."
+venue: "arXiv preprint arXiv:2612.30627 (2026). In review."
+---
+
+{{< meta venue >}}
+
+[arXiv preprint](https://arxiv.org/abs/2612.30627) · [Download PDF (arXiv)](https://arxiv.org/pdf/2612.30627) · [Reproduction scripts](https://github.com/NickAlger/lgpsf-antarctica) · [Data](https://doi.org/10.18738/T8/NTOOUN)
+
+## Abstract
+
+We present a Laguerre-Gaussian point spread function (LGPSF) method for constructing Hessian preconditioners for large-scale high-rank ice-sheet inverse problems. LGPSF models each Hessian impulse response (scaled Hessian row) as a linear combination of Laguerre-Gaussian (LG) modes in local ellipsoid coordinates, accommodating rapid spatial variation in impulse response scale and shape. We determine the model parameters for each Hessian row through “row probing:” small, independent least-squares fits which use Hessian-vector products with random vectors as training data. We demonstrate the method on inversion for basal friction beneath the Antarctic ice sheet using surface velocity observations and a nonlinear full-Stokes model. At L-curve regularization, inexact Newton-CG with LGPSF preconditioning achieved over 6 orders of magnitude in gradient reduction in 6.2 hours and 314 cumulative CG iterations, while conventional regularization preconditioning did not converge in its budget, achieving less than 2 orders of magnitude reduction in 44.6 hours and 3323 CG iterations. At the solution, the condition number of the LGPSF preconditioned Gauss-Newton Hessian is $\kappa=190$ at 55 probes, compared to $\kappa=1.6 \times 10^6$ for regularization preconditioning. Hessian approximation error remains stable across mesh refinements from 163 thousand to 1.2 million basal degrees of freedom and across subproblems carved out from the continental domain with areas from 0.28 to 11.95 million $\text{km}^2$. The results indicate that the proposed LGPSF preconditioner is robust to mesh refinement and area expansion, and yields a much better conditioned Hessian and is much faster than widely-used regularization preconditioning. Taken together, these properties make converged solutions tractable for large-scale ice sheet inverse problems where they would otherwise be prohibitively expensive.
+
+## BibTeX
+
+```bibtex
+@misc{alger2026fast,
+  title={Fast continental scale ice sheet inversion via high-rank Laguerre-Gaussian point spread function Hessian approximation},
+  author={Alger, Nick and Hartland, Tucker and Eswar, Srinivas and Petra, Noemi and Ghattas, Omar},
+  year={2026},
+  eprint={2612.30627},
+  archivePrefix={arXiv}
+}
+```

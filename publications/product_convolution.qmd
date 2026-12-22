@@ -2,7 +2,7 @@
 title: "Scalable matrix-free adaptive product-convolution approximation for locally translation-invariant operators"
 author: "Nick Alger, Vishwas Rao, Aaron Myers, Tan Bui-Thanh, and Omar Ghattas"
 date: 2019-07-23
-categories: [Published]
+kind: "SIAM Journal on Scientific Computing"
 image: advection_iterate_comparison_krylov.png
 description: "Matrix-free adaptive product-convolution approximation of high-rank locally translation-invariant operators, with applications to Schur complements, Hessians, and other operators arising in PDE-constrained inverse problems."
 venue: "SIAM Journal on Scientific Computing 41, no. 4 (2019): A2296-A2328."

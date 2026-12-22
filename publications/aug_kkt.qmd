@@ -2,7 +2,7 @@
 title: "A data scalable augmented Lagrangian KKT preconditioner for large-scale inverse problems"
 author: "Nick Alger, Umberto Villa, Tan Bui-Thanh, and Omar Ghattas"
 date: 2017-10-24
-categories: [Published]
+kind: "SIAM Journal on Scientific Computing"
 image: aug_kkt.png
 description: "A data scalable block diagonal preconditioner for the KKT operators arising in inverse problems."
 venue: "SIAM Journal on Scientific Computing 39, no. 5 (2017): A2365-A2393."

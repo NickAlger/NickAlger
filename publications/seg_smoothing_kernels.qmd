@@ -2,7 +2,7 @@
 title: "Full-waveform inversion using smoothing kernels"
 author: "Zhiguang Xue, Nick Alger, and Sergey Fomel"
 date: 2016-10-16
-categories: [Published]
+kind: "SEG Technical Program Expanded Abstracts"
 image: FWI_smoothing.png
 description: "A residual smoothing continuation strategy to address cycle skipping in full-waveform inversion."
 venue: "SEG Technical Program Expanded Abstracts 2016. Society of Exploration Geophysicists, 2016. 1358-1363."

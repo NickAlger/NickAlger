@@ -2,7 +2,7 @@
 title: "Point spread function approximation of high-rank Hessians with locally supported nonnegative integral kernels"
 author: "Nick Alger, Tucker Hartland, Noemi Petra, and Omar Ghattas"
 date: 2024-05-13
-categories: [Published]
+kind: "SIAM Journal on Scientific Computing"
 image: psf_hessian.png
 description: "Matrix-free point spread function approximation of operators with locally supported nonnegative integral kernels. Used for preconditioning high-rank Hessians in inverse problems governed by PDEs."
 venue: "SIAM Journal on Scientific Computing 46, no. 3 (2024): A1658-A1689."
